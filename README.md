@@ -52,3 +52,4 @@
 # bigbanaka
 # bigbanaka
 # 228228283838238asukanahui
+# lonkretika
